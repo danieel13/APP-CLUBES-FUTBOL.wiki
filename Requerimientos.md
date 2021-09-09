@@ -12,9 +12,9 @@
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ04 | Levar el registro de los goles de los jugadores.                            | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
+| RQ04 | Llevar el registro de los goles de los jugadores.                           | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ05 | Levar el registro de los goles de los jugadores.                            | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
+| RQ05 | Agregar y eliminar jugadores del club.                                      | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
 

@@ -1,6 +1,6 @@
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Guardar los datos de los jugadores que ingresan al club.                    | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
+| RQ01 | Agregar los jugadores en orden alfabetico           | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  

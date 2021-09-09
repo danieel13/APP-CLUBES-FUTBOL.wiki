@@ -20,5 +20,5 @@
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ05 |                                    | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
+| RQ05 |  Registrar los premios de cada jugador.                                     | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
 

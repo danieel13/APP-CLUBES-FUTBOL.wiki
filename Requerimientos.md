@@ -22,3 +22,5 @@
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ05 |  Registrar los premios de cada jugador.                                     | Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
 
+
+

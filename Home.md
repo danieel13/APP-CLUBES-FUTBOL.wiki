@@ -1,7 +1,7 @@
 
 
-### Proyecto futbol club
-Espacio donde se encuentran varios proyectos que visualizan las diversas opciones de conexión a Bases de datos vía JDBC.
+### PSG PLAYERS
+Objeto: Aplicación para llevar el registro de los jugadores de futbol del club París Saint-Germain.
 
 
 | Requerimientos | Versión |

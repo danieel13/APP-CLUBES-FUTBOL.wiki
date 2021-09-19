@@ -2,7 +2,7 @@
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 | La aplicación debe tener un botón para agregar los jugadores, al agregar el jugador, debe tener los siguientes datos: Nombre completo, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club.                    | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
 | RQ02 |Despues de cada partido el asistente tecnico debera actualizar la siguiente informacion en la aplicacion: Partidos jugados, minutos jugados, goles y asistencias.              | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
-| RQ03 | Cada jugador debe tener el registro de la historia clínica (Lesiones, enfermedades).                  | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
-| RQ04 | La aplicación debe tener un botón para editar los datos de cada jugador.                | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
-| RQ05 | Los jugadores se deben poder eliminar cuando ya no pertenezca al club.            | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
+| RQ03 | La aplicacion debe tener el registro de la historia clinica de cada jugador, y despues de cada partido el medico del club debe subir un regisstro de como se encuentra cada jugadodor.               | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
+| RQ04 | La aplicación debe tener un botón para editar los datos de cada jugador, estos datos van a ser editados por el asistente tecnico del club (Partidos jugados, minutos jugados, goles y asistencias).                | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
+| RQ05 |Cuando un jugador ya no pertenezca al club la aplicacion debe tener una opcion para eliminar el jugadore, quitandolo de la lista de los jugadores del club.         | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
 | RQ06|                 | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|

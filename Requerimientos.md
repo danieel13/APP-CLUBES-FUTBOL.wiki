@@ -1,3 +1,5 @@
+[REQUERIMIENTOS OFICIALES](https://github.com/danieel13/APP-CLUBES-FUTBOL/files/7247957/AppClubes.pdf)
+
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 | La aplicación debe tener un botón para agregar los jugadores, al agregar el jugador, debe tener los siguientes datos: Nombre completo, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club.                    | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|

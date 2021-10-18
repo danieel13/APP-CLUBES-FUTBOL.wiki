@@ -14,9 +14,9 @@
 CU01
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
-| Nombre                     | Confirmar Usuarios                                                |
-| Datos de entrada           | Nombre, Contraseña                                              |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                  |
+| Nombre                     | Agregar jugadores.                                              |
+| Datos de entrada           | Nombre completo, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club.                                         |
 | Datos de salida            | Pantalla Principal                                              |
 | Actor                      | Usuarios                                    |
 | Pre Condición              | N/A                                                             |

@@ -21,3 +21,91 @@ CU01
 | Actor                      | Usuarios                                    |
 | Pre Condición              | N/A                                                             |
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+CU02
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+CU03
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+CU04
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+CU05
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+CU06
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+CU07
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+CU08
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+
+CU09
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |

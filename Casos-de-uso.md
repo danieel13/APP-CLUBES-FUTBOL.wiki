@@ -11,7 +11,7 @@
 | [CU09](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
 ## Tablas Caso de uso.
 
-##CU01
+CU01
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Mateo González                                      |

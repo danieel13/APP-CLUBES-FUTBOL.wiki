@@ -1,8 +1,1 @@
-| Código | Nombre |
-|------|-----|
-| CU01 |Generar facturas |
-| CU02 |Cambiar estado de la factura |
-| CU03 |Consultar factura |
-| CU04 |Consultar registros|
-| CU05 |Conectarse a un modelo de datos diferente |
-| CU06 |Generar facturas con datos del usuario|
+Caso de Uso | Caso de uso | Descripción Corta                                                                                     | Prioridad | |-------------|--------------------------------------------------------------------------------------------------|-----------| | [CU01](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu01)        | Confirmar el ingreso de usuarios                                    | Media     | | [CU02](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu02)        | Mostrar los jugadores: nombre, número de años, número de anotaciones en la base de datos| Alto     | | [CU03](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu03)        | Añadir jugadores nuevos en la lista jugadores                                                           | Alto      | | [CU04](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-

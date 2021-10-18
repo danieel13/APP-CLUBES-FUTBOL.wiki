@@ -17,26 +17,26 @@ CU01
 | Autor                      | Daniel Fernando Valencia Chapeta.                                  |
 | Nombre                     | Agregar jugadores.                                              |
 | Datos de entrada           | Nombre completo, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club.                                         |
-| Datos de salida            | Pantalla Principal                                              |
-| Actor                      | Usuarios                                    |
-| Pre Condición              | N/A                                                             |
-| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+| Datos de salida            | N/A                                            |
+| Actor                      | Usuario                             |
+| Pre Condición              | El jugador no este en el club.                                                         |
+| Post Condición             | N/A|
 
 CU02
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
-| Nombre                     | Confirmar Usuarios                                                |
-| Datos de entrada           | Nombre, Contraseña                                              |
-| Datos de salida            | Pantalla Principal                                              |
-| Actor                      | Usuarios                                    |
-| Pre Condición              | N/A                                                             |
-| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                      |
+| Nombre                     | Actualizar despues de cada partido.                                               |
+| Datos de entrada           | Partidos jugados, minutos jugados, goles y asistencias.                                            |
+| Datos de salida            | N/A                                              |
+| Actor                      | Usuario                                  |
+| Pre Condición              | EL jugador debe estar en el club.                                                            |
+| Post Condición             |Si el jugador esta en el club, los datos seran actualizados. |
 
 CU03
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Confirmar Usuarios                                                |
 | Datos de entrada           | Nombre, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |
@@ -47,7 +47,7 @@ CU03
 CU04
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Confirmar Usuarios                                                |
 | Datos de entrada           | Nombre, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |
@@ -58,7 +58,7 @@ CU04
 CU05
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Confirmar Usuarios                                                |
 | Datos de entrada           | Nombre, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |
@@ -69,7 +69,7 @@ CU05
 CU06
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Confirmar Usuarios                                                |
 | Datos de entrada           | Nombre, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |
@@ -80,7 +80,7 @@ CU06
 CU07
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Confirmar Usuarios                                                |
 | Datos de entrada           | Nombre, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |
@@ -91,7 +91,7 @@ CU07
 CU08
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Confirmar Usuarios                                                |
 | Datos de entrada           | Nombre, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |
@@ -102,7 +102,7 @@ CU08
 CU09
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Mateo González                                      |
+| Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Confirmar Usuarios                                                |
 | Datos de entrada           | Nombre, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |

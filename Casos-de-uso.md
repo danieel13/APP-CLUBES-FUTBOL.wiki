@@ -10,3 +10,14 @@
 | [CU08](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu08)        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
 | [CU09](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        | Advertir cuando las existencias sean menores a 10                                                | bajo      |
 ## Tablas Caso de uso.
+
+##CU01
+| Campo                      | Información                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Mateo González                                      |
+| Nombre                     | Confirmar Usuarios                                                |
+| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de salida            | Pantalla Principal                                              |
+| Actor                      | Usuarios                                    |
+| Pre Condición              | N/A                                                             |
+| Post Condición             | Si es correcta la información ingresara a la pantalla principal |

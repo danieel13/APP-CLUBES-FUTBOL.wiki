@@ -1,14 +1,14 @@
 | Caso de uso | Descripción Corta                                                                                     | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
 | [CU01]      | Agregar los jugadores.                                   | Media     |
-| [CU02]       | Mostrar los elementos: identificador, nombre y cantidad de todos los productos en la base de datos| Alto     |
-| [CU03]     | Crear elementos nuevos en el inventario                                                          | Alto      |
-| [CU04]        | Editar los elementos del inventario                                           | Alto      |
-| [CU05]        | Borrar un elemento en el inventario                                                              | Alto      |
-| [CU06]        | Crear nuevos roles de empleado(n)                                                                | Medio     |
+| [CU02]       | Actualizar despues de cada partido. | Alto     |
+| [CU03]     | Registro historia clinica.                                                         | Alto      |
+| [CU04]        | Editar jugadores.                                           | Alto      |
+| [CU05]        | Eliminar jugadores.                                                              | Alto      |
+| [CU06]        | Ordenar jugadores.                                                                | Medio     |
 | [CU07]       | Borrar los Roles de empleado(n)                                                                  | Medio     |
-| [CU08]        | Mostrar las estadísticas del día en una tabla al presionar en el botón "Finalizar día"           | Medio     |
-| [CU09]       | Advertir cuando las existencias sean menores a 10                                                | bajo      |
+| [CU08]        | Mostrar jugadores.           | Medio     |
+| [CU09]       | Buscar jugador.                                               | bajo      |
 ## Tablas Caso de uso.
 
 CU01
@@ -48,7 +48,7 @@ CU04
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
-| Nombre                     | Editar jugadores                                             |
+| Nombre                     | Editar jugadores.                                             |
 | Datos de entrada           | Partidos jugados, minutos jugados, goles y asistencias                                              |
 | Datos de salida            | N/A                                              |
 | Actor                      | Usuario                                    |

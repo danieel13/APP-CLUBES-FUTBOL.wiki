@@ -81,9 +81,9 @@ CU07
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
-| Nombre                     | Confirmar Usuarios                                              |
+| Nombre                     | Iniciar sesión                                              |
 | Datos de entrada           | Usuario, Contraseña                                              |
-| Datos de salida            | Pantalla Principal                                              |
+| Datos de salida            | N/A                                             |
 | Actor                      | Usuario                                    |
 | Pre Condición              | N/A                                                             |
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |

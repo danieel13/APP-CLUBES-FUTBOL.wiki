@@ -11,3 +11,15 @@
 | Pre Condición              | El jugador no este en el club.                                                         |
 | Post Condición             | N/A      |
 | Mockup                     | Foto |
+
+## Fujo
+| Actor                      | Sistema                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Daniel Fernando Valencia Chapeta.                                  |
+| Nombre                     | Agregar jugadores.     
+
+## Excepciones
+| Paso                       | Solución                                                     |
+|----------------------------|-----------------------------------------------------------------|
+| Autor                      | Daniel Fernando Valencia Chapeta.                                  |
+| Nombre                     | Agregar jugadores.  

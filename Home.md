@@ -1,8 +1,14 @@
 # Aplicación deportista-club
 Objeto: Aplicación para gestionar los jugadores de futbol del club París Saint-Germain, el cual debe tener algunos datos importantes de los jugadores, el seguimiento del estado físico de los jugadores y se debe poder agregar e inactivar jugadores del equipo.
 
-# Fase de análisis
+# FASE DE ANÁLISIS 
 
 * [Requisitos](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requisitos)
 * [Requerimientos](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requerimientos)
 * [Casos de uso](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Casos-de-uso)
+
+# DISEÑO
+
+* [Modelo conceptual](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requisitos)
+* [Diagrama de clases](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requisitos)
+* [Plan de pruebas](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requisitos)

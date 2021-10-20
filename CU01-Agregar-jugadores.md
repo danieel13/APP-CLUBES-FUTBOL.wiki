@@ -1,27 +1,27 @@
 ## Identificación
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores.                                              |
-| Descrpción                 | Descripcion                                              |
-| Datos de entrada           | Nombre completo, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club.                                         |
+| Autor                      | Daniel Valencia                               |
+| Nombre                     | Agregar jugadores                                             |
+| Descrpción                 | El usuario debe seleccionar la opcion agregar jugador, depues de eso se ingresaran los datos requeridos del jugador para asi poder agregarlo                                              |
+| Datos de entrada           | Nombre completo, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club                                    |
 | Datos de salida            | N/A                                            |
-| Actor                      | Usuario                             |
-| Requerimiento base         | RQ01                             |
-| Pre Condición              | El jugador no este en el club.                                                         |
-| Post Condición             | N/A      |
-| Mockup                     | Foto |
+| Actor                      | Administrador |
+| Requerimiento base         | RQ01                         |
+| Pre Condición              | El jugador no este en el club                                                         |
+| Post Condición             | Se agrega un nuevo jugador al club     |
+| Mockup                     | [![Agregar-jugadores.png](https://i.postimg.cc/ZnzZ92DC/Agregar-jugadores.png)](https://postimg.cc/8J4x9KGS)|
 
 ## Fujo
 | Actor                      | Sistema                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores.     |
+| |                                |
+| |      |
 
 ## Excepciones
 | Paso                       | Solución                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores.  |
+| |                                  |
+| |  |
 
 [Volver](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Casos-de-uso)

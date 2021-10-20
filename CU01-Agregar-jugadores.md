@@ -16,10 +16,10 @@
 | Actor                      | Sistema                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores.     
+| Nombre                     | Agregar jugadores.     |
 
 ## Excepciones
 | Paso                       | Solución                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores.  
+| Nombre                     | Agregar jugadores.  |

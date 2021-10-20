@@ -11,3 +11,5 @@
 | RQ07| La aplicación debe tener una pantalla para iniciar sesión, el cual pedirá un usuario y una contraseña, para que el usuario realice las modificaciones que se requieran.  | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
 | RQ08| Los jugadores deben ser mostrados en una tabla en donde muestre dos columnas: id del jugador (número de identificación) y el nombre del jugador.   | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
 | RQ09| La aplicación debe contar con una barra de búsqueda en la que se ingresa el id del jugador (número de identificación) o el nombre del jugador y debe mostrar los resultados obtenidos a esa búsqueda.  | Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
+
+[Volver](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki)

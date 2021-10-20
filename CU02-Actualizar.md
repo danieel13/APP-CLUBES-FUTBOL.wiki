@@ -6,7 +6,7 @@
 | Datos de entrada           | Partidos jugados, minutos jugados, goles y asistencias.                                            |
 | Datos de salida            | N/A                                              |
 | Actor                      | Usuario                                  |
-| Requerimiento base         | RQ01                             |
+| Requerimiento base         | RQ02                             |
 | Pre Condición              | EL jugador debe estar en el club.                                                            |
 | Post Condición             | Si el jugador esta en el club, los datos seran actualizados. |
 | Mockup                     | Foto |
@@ -16,10 +16,10 @@
 | Actor                      | Sistema                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores.     
+| Nombre                     | Agregar jugadores.     |
 
 ## Excepciones
 | Paso                       | Solución                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores. 
+| Nombre                     | Agregar jugadores. |

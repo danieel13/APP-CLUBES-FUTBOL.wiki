@@ -1,6 +1,6 @@
 | Caso de uso | Descripción Corta                                                                                     | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
-| [CU01]      | Agregar los jugadores.                                   | Media     |
+| [CU01](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU01-Agregar-jugadores)      | Agregar los jugadores.                                   | Media     |
 | [CU02]       | Actualizar despues de cada partido. | Alto     |
 | [CU03]     | Registro historia clinica.                                                         | Alto      |
 | [CU04]        | Editar jugadores.                                           | Alto      |

@@ -2,7 +2,7 @@
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
 | [CU01](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU01-Agregar-jugadores)      | Agregar los jugadores.                                   | Media     |
 | [CU02](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU02-Actualizar)       | Actualizar despues de cada partido. | Alto     |
-| [CU03]     | Registro historia clinica.                                                         | Alto      |
+| [CU03](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU03-Registro-historia-clinica)     | Registro historia clinica.                                                         | Alto      |
 | [CU04]        | Editar jugadores.                                           | Alto      |
 | [CU05]        | Eliminar jugadores.                                                              | Alto      |
 | [CU06]        | Ordenar jugadores.                                                                | Medio     |

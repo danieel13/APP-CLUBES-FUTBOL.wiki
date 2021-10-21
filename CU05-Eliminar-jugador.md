@@ -10,7 +10,7 @@ CU05
 | Requerimiento base         | RQ05                            |
 | Pre Condición              | El jugador debe estar en el club                                                             |
 | Post Condición             | EL jugador será eliminado del club|
-| Mockup                     | Foto |
+| Mockup                     | [![image.png](https://i.postimg.cc/3RBtwVkF/image.png)](https://postimg.cc/N9K6JN7K)|
 
 ## Fujo
 | Actor                      | Sistema                                                     |

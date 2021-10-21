@@ -4,7 +4,7 @@
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Registro historia clinica.                                                |
-| Descripción                | El medico del club debe escribir un registro del estado fisico de cada jugador                                      |
+| Descripción                | El medico del club debe escribir un registro del estado fisico de cada jugador     |
 | Datos de entrada           | Enfermedades que tenga el jugador, escrito del estado fisico del jugadore despues de cada partido            |
 | Datos de salida            | N/A                                            |
 | Actor                      | Medico del club|

@@ -6,7 +6,7 @@ CU08
 | Datos de entrada           | N/A                                           |
 | Datos de salida            | Lista de los jugadores                                              |
 | Actor                      | Usuarios                                    |
-| Requerimiento base         | RQ01                             |
+| Requerimiento base         | RQ07                             |
 | Pre Condición              | N/A                                                             |
 | Post Condición             | N/A |
 | Mockup                     | Foto |

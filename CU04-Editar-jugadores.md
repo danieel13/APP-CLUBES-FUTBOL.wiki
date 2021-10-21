@@ -2,6 +2,7 @@
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Editar jugadores.                                             |
+| Descripción                | El asistete tecnico podra editar     |
 | Datos de entrada           | Partidos jugados, minutos jugados, goles y asistencias                                              |
 | Datos de salida            | N/A                                              |
 | Actor                      | Usuario                                    |

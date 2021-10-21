@@ -3,12 +3,13 @@ CU05
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Eliminar jugadores.                                               |
+| Descripción                | El administrador podrá eliminar a un jugador cuando ya no pertenezca al club    |
 | Datos de entrada           | Nombre completo del jugador a eliminar                                             |
 | Datos de salida            | N/A                                              |
-| Actor                      | Usuario                                    |
-| Requerimiento base         | RQ01                             |
-| Pre Condición              | El jugador debe estar en el club.                                                             |
-| Post Condición             | N/A|
+| Actor                      | Administrador|
+| Requerimiento base         | RQ05                            |
+| Pre Condición              | El jugador debe estar en el club                                                             |
+| Post Condición             | EL jugador será eliminado del club|
 | Mockup                     | Foto |
 
 ## Fujo

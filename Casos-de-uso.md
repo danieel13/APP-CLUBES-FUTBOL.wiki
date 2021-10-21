@@ -7,7 +7,7 @@
 | [CU05](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU05-Eliminar-jugador)        | Eliminar jugadores.                                                              | Alto      |
 | [CU06](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU06-Iniciar-sesi%C3%B3n)       | Iniciar sesión                                                                  | Medio     |
 | [CU07](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU07-Mostrar-jugadores)        | Mostrar jugadores.           | Medio     |
-| [CU08](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU09-Buscar-jugador)       | Buscar jugador.                                               | bajo      |
+| [CU08](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/CU08-Buscar-jugador)       | Buscar jugador.                                               | bajo      |
 
 ## Diagrama general de los casos de uso
 [![Diagrama-casos-de-uso.png](https://i.postimg.cc/qv8syTFT/Diagrama-casos-de-uso.png)](https://postimg.cc/dhVZczvH)

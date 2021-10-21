@@ -2,14 +2,14 @@
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Editar jugadores.                                             |
-| Descripción                | El asistete tecnico podra editar     |
-| Datos de entrada           | Partidos jugados, minutos jugados, goles y asistencias                                              |
-| Datos de salida            | N/A                                              |
-| Actor                      | Usuario                                    |
-| Requerimiento base         | RQ01                             |
+| Descripción                | El asistete tecnico podra editar los dato del jugador ya ingresado    |
+| Datos de entrada           | Nombre completo, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club                                              |
+| Datos de salida            | jugador actualizado                                              |
+| Actor                      | Asistente tecnico|
+| Requerimiento base         | RQ04                             |
 | Pre Condición              | El jugador debe estar en el club.                                                             |
-| Post Condición             | Si el jugador esta en el club, los datos seran actualizados. |
-| Mockup                     | Foto |
+| Post Condición             | Datos del jugador actualizados |
+| Mockup                     | [![Editar-jugador.png](https://i.postimg.cc/vZr92xVK/Editar-jugador.png)](https://postimg.cc/yDNkkdnh)|
 
 ## Fujo
 | Actor                      | Sistema                                                     |

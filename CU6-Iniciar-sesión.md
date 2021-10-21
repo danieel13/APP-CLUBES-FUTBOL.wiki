@@ -1,13 +1,13 @@
-CU07
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Iniciar sesión                                              |
+| Descripción                | Se debe iniciar sesión en la aplicación para poder realizar las modificaciones requeridas                                         |
 | Datos de entrada           | Usuario, Contraseña                                              |
 | Datos de salida            | N/A                                             |
 | Actor                      | Usuario                                    |
-| Requerimiento base         | RQ01                             |
-| Pre Condición              | N/A                                                             |
+| Requerimiento base         | RQ06                             |
+| Pre Condición              | El usuario y la contraseña deben ser correctos                                                            |
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |
 | Mockup                     | Foto |
 

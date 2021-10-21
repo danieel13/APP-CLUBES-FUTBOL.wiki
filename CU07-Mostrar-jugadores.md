@@ -3,24 +3,25 @@ CU08
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
 | Nombre                     | Mostrar jugadores.                                               |
+| Descripción                | Se mostrara la lista de los jugadores                                         |
 | Datos de entrada           | N/A                                           |
 | Datos de salida            | Lista de los jugadores                                              |
-| Actor                      | Usuarios                                    |
+| Actor                      | Administrador|
 | Requerimiento base         | RQ07                             |
-| Pre Condición              | N/A                                                             |
-| Post Condición             | N/A |
-| Mockup                     | Foto |
+| Pre Condición              | EL club debe tener los jugadores                                                             |
+| Post Condición             | Se muestra la lista de los jugadores |
+| Mockup                     | [![image.png](https://i.postimg.cc/YS9YMr4p/image.png)](https://postimg.cc/nXyC1tY5)|
 
 ## Fujo
 | Actor                      | Sistema                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores.     |
+| |                                   |
+| |      |
 
 ## Excepciones
 | Paso                       | Solución                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| Autor                      | Daniel Fernando Valencia Chapeta.                                  |
-| Nombre                     | Agregar jugadores.  |
+| |                                 |
+| |   |
 
 [Volver](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Casos-de-uso)

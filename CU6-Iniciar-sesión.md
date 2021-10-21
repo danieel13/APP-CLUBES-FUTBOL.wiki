@@ -9,7 +9,7 @@
 | Requerimiento base         | RQ06                             |
 | Pre Condición              | El usuario y la contraseña deben ser correctos                                                            |
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |
-| Mockup                     | Foto |
+| Mockup                     | [![image.png](https://i.postimg.cc/GhqQv5nS/image.png)](https://postimg.cc/kBRKmw4x)|
 
 ## Fujo
 | Actor                      | Sistema                                                     |

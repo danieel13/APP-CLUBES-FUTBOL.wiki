@@ -1,6 +1,23 @@
+## Aplicación deportista-club
 * [Home](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki)
 
 Análisis
 * [Requisitos](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requisitos)
 * [Requerimiento](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requerimientos)
 * [Casos de uso](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Casos-de-uso)
+
+Diseño
+* Modelo conceptual
+* Diagrama de clases
+* Plan de pruebas
+* Modelo persistencia
+* Mapa de navegación
+
+Construcción
+* URL de la entrega
+* Pruebas
+* URL ajustes pruebas
+
+Implementación
+* URL producción
+* Acta entrega

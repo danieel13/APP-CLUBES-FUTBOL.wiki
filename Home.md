@@ -13,6 +13,6 @@ Aplicación web
 
 ## DISEÑO
 
-* [Modelo conceptual](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requisitos)
-* [Diagrama de clases](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requisitos)
-* [Plan de pruebas](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Requisitos)
+* [Modelo conceptual](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Modelo-conceptual)
+* [Diagrama de clases](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Diagrama-de-clases)
+* [Plan de pruebas](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Plan-de-pruebas)

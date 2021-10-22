@@ -4,7 +4,7 @@
 | Autor                      | Daniel Valencia                               |
 | Nombre                     | Agregar jugadores                                             |
 | Descrpción                 | El usuario debe seleccionar la opcion agregar jugador, depues de eso se ingresaran los datos requeridos del jugador para asi poder agregarlo                                              |
-| Datos de entrada           | Nombre completo, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club                                    |
+| Datos de entrada           | Nombre completo, id, fecha de nacimiento, nacionalidad, estatura, peso, posición y fecha en la que ingreso al club                                    |
 | Datos de salida            | N/A                                            |
 | Actor                      | Administrador |
 | Requerimiento base         | RQ01                         |

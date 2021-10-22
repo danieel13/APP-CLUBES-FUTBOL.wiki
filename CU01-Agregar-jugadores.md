@@ -10,7 +10,7 @@
 | Requerimiento base         | RQ01                         |
 | Pre Condición              | El jugador no este en el club                                                         |
 | Post Condición             | Se agrega un nuevo jugador al club     |
-| Mockup                     | [![Agregar-jugadores.png](https://i.postimg.cc/ZnzZ92DC/Agregar-jugadores.png)](https://postimg.cc/8J4x9KGS)|
+| Mockup                     |[![image.png](https://i.postimg.cc/wT6h8gDM/image.png)](https://postimg.cc/3Wcy2MSQ) [![Agregar-jugadores.png](https://i.postimg.cc/ZnzZ92DC/Agregar-jugadores.png)](https://postimg.cc/8J4x9KGS)|
 
 ## Fujo
 | Actor                      | Sistema                                                     |

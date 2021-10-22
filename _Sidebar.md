@@ -7,7 +7,7 @@ Análisis
 * [Casos de uso](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Casos-de-uso)
 
 Diseño
-* Modelo conceptual
+* [Modelo conceptual](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Modelo-conceptual)
 * Diagrama de clases
 * Plan de pruebas
 * Modelo persistencia

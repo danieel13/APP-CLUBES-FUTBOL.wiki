@@ -4,6 +4,10 @@ Objeto: Aplicación para gestionar los jugadores de futbol del club París Saint
 Ingeniero: Daniel Fernado Valencia
 
 Aplicación web
+ 
+|Requerimiento | Versión| 
+|-|-|
+| JDK | 1.8 o superior |
 
 ## FASE DE ANÁLISIS 
 

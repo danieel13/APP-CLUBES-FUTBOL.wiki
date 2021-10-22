@@ -15,13 +15,15 @@
 ## Fujo
 | Actor                      | Sistema                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| |                                |
-| |      |
+| 1.Digitar los dato correspondientes|                                |
+| 2. Hacer click sobre el boton "Agregar" |  3. Valida que los datos sean correctos    |
+|  |  4. Persiste la información    |
+| |  5. Muestra el menu pricipal de opciones    |
 
 ## Excepciones
 | Paso                       | Solución                                                     |
 |----------------------------|-----------------------------------------------------------------|
-| |                                  |
-| |  |
+| 3. los datos no son correctos | 3.1 No se persisten los datos              |
+| | 3.2 Mensaje "Los datos no son correctos" |
 
 [Volver](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Casos-de-uso)

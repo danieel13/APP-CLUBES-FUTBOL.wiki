@@ -5,7 +5,7 @@
 | 3 | Llevar el registro de las lesiones de los jugadores |
 | 4 | Editar la información de los jugadores ya agregados |
 | 5 | Eliminar jugadores que ya no pertenezcan al club|
-| 6 | Pantalla para iniciar sesión|
+| 6 | Persistir los Datos en BD|
 | 7 | Mostar los jugadores en una tabla|
 
 [Volver](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki)

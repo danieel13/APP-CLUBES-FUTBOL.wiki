@@ -1,6 +1,15 @@
 ## Definicíon 
-| | Elementos| 
-|-|-|
-| Tablas | Jugadores |
-| Tipo de persistencia | Base de datos |
-| Motor | PostgreSQL |
+La aplicación tiene una base de datos sqlite con la siguiente tabla:
+| Jugadores| 
+|-|
+| id|
+| Nombre |
+| FechaNacimiento|
+| Nacionalidad |
+| Estatura |
+| Peso |
+| Posicion |
+| Jugadores |
+| Fecha Ingreso |
+| PostgreSQL |
+| PostgreSQL |

@@ -20,4 +20,4 @@ Construcción
 
 Implementación
 * URL producción
-* Acta entrega
+* [Acta entrega](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Acta-de-entrega)

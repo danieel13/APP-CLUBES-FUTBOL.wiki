@@ -14,7 +14,7 @@ Diseño
 * Mapa de navegación
 
 Construcción
-* URL de la entrega
+* [URL de la entrega](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Modelo-persistencia)
 * Pruebas
 * URL ajustes pruebas
 

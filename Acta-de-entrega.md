@@ -1,1 +1,1 @@
-[Acta de entrega](Acta_de_entrega.pdf)
+[Acta de entrega](https://github.com/danieel13/APP-CLUBES-FUTBOL/blob/master/Acta_de_entrega.pdf)

@@ -3,7 +3,7 @@ Objeto: Aplicación para gestionar los jugadores de futbol del club París Saint
 
 Ingeniero: Daniel Fernado Valencia
 
-Aplicación estand alone
+Aplicación estand alone, con lenguaje de programación java, base de datos sqlite y utilizando la metodología en cascada.
  
 |Requerimiento | Versión| 
 |-|-|

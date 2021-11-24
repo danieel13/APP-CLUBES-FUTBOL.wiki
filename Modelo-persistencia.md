@@ -11,5 +11,8 @@ La aplicación tiene una base de datos sqlite con la siguiente tabla:
 | Posicion |
 | Jugadores |
 | Fecha Ingreso |
-| PostgreSQL |
-| PostgreSQL |
+| Goles |
+| Partidos Jugados |
+| Asistencia |
+| Minutos Jugados |
+| Lesiones |

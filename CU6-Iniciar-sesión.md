@@ -1,15 +1,15 @@
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Daniel Fernando Valencia Chapeta.                                      |
-| Nombre                     | Iniciar sesión                                              |
-| Descripción                | Se debe iniciar sesión en la aplicación para poder realizar las modificaciones requeridas                                         |
-| Datos de entrada           | Usuario, Contraseña                                              |
+| Nombre                     | Persistir datos                                              |
+| Descripción                | Los datos deberán ser persistidos en una base de datos, con las tablas necesarias para el correcto funcionamiento de la aplicación.                                         |
+| Datos de entrada           |                                               |
 | Datos de salida            | N/A                                             |
-| Actor                      | Usuario                                    |
+| Actor                      |                                   |
 | Requerimiento base         | RQ06                             |
-| Pre Condición              | El usuario y la contraseña deben ser correctos                                                            |
-| Post Condición             | Si es correcta la información ingresara a la pantalla principal |
-| Mockup                     | [![image.png](https://i.postimg.cc/GhqQv5nS/image.png)](https://postimg.cc/kBRKmw4x)|
+| Pre Condición              |                                                             |
+| Post Condición             |  |
+| Mockup                     | |
 
 ## Fujo
 | Actor                      | Sistema                                                     |

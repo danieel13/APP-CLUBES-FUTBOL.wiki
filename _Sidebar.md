@@ -18,5 +18,5 @@ Construcción
 * Pruebas
 
 Implementación
-* URL producción
+* [Pruebas]()
 * [Acta entrega](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Acta-de-entrega)

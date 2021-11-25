@@ -9,7 +9,7 @@ Análisis
 Diseño
 * [Modelo conceptual](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Modelo-conceptual)
 * [Diagrama de clases](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Diagrama-de-clases)
-* [Plan de pruebas](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Plan-de-pruebas)
+* Plan de pruebas
 * [Modelo persistencia](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Modelo-persistencia)
 * [Mapa de navegación](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Mapa-de-navegaci%C3%B3n)
 

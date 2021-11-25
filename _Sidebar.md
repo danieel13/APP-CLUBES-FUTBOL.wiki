@@ -11,7 +11,7 @@ Diseño
 * [Diagrama de clases](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Diagrama-de-clases)
 * [Plan de pruebas](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Plan-de-pruebas)
 * [Modelo persistencia](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Modelo-persistencia)
-* Mapa de navegación
+* [Mapa de navegación](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Mapa-de-navegaci%C3%B3n)
 
 Construcción
 * [URL de la entrega](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/URL-Entrega)

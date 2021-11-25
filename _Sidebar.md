@@ -18,5 +18,5 @@ Construcción
 * [Pruebas](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Pruebas)
 
 Implementación
-* [Pruebas]()
+* [producción]()
 * [Acta entrega](https://github.com/danieel13/APP-CLUBES-FUTBOL/wiki/Acta-de-entrega)
